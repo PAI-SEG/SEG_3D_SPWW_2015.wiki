@@ -2,6 +2,13 @@ Welcome to the SEG_3D_SPWW_2015 wiki!
 
 Feel free to refactor this wiki into individual pages if it gets unwieldy. 
 
+# Installing Madagascar
+
+* https://www.macports.org/ 
+* http://www.ahay.org/wiki/Installation
+* http://www.ahay.org/wiki/Advanced_Installation
+* http://www.ahay.org/wiki/Advanced_Installation#Mac_OS_X discusses using macports to fftw and quartz
+
 # Installing Python API for Madagascar
 
 There are different levels of Python integration used in Madagascar. Here we are trying to use Python to develop new processing routines. A simpler goal would be to use Scons to run existing Madagascar programs in a flow. 
