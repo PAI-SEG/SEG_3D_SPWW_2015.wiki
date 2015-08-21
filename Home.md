@@ -32,4 +32,9 @@ I tried to install scons using a version of conda that I had installed last year
     conda install -c https://conda.binstar.org/anaconda scons
     conda install --no-deps pycosat-0.6.1-py27_0.tar.bz2 
 
-
+********************************************************************************************************
+This is my .bash_profile , i couldn't figure out the path until i did this....
+PATH=/Users/mohamadkreidieh/RSFROOT/bin:/Users/mohamadkreidieh/Madagascar1.7/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:/opt/X11/bin
+export RSFROOT=/Users/mohamadkreidieh/RSFROOT
+source /Users/mohamadkreidieh/RSFROOT/share/madagascar/etc/env.sh
+********************************************************************************************************
