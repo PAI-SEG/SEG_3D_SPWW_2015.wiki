@@ -17,7 +17,7 @@ Then in a MacOSX terminal I used 'conda' to install the Python notebook applicat
 To use the Python API you need Swig 
  
     sudo port selfupdate
-    sudo port install swig (3.0.7?)
+    sudo port install swig
     sudo port install swig-python
 
 Now you can install Madagascar 
