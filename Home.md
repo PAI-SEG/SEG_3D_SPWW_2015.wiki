@@ -21,6 +21,33 @@ Then in a MacOSX terminal I used 'conda' to install the Python notebook applicat
     conda install scons
     conda update ipython ipython-notebook
 
+# To use port you need MacPorts
+Source Installation
+If on the other hand you decide to install MacPorts from source, there are still a couple of things you will need to do after downloading the tarball before you can start installing ports, namely compiling and installing MacPorts itself:
+
+“cd” into the directory where you downloaded the package and run “tar xjvf MacPorts-2.3.3.tar.bz2” or “tar xzvf MacPorts-2.3.3.tar.gz”, depending on whether you downloaded the bz2 tarball or the gz one, respectively.
+Build and install the recently unpacked sources:
+cd MacPorts-2.3.3
+./configure && make && sudo make install
+Optionally:
+cd ../
+rm -rf MacPorts-2.3.3*
+These steps need to be perfomed from an administrator account, for which “sudo” will ask the password upon installation. This procedure will install a pristine MacPorts system and, if the optional steps are taken, remove the as of now unnecessary MacPorts-2.3.3 source directory and corresponding tarball.
+
+To customize your installation you should read the output of “./configure --help | more” and pass the appropriate options for the settings you wish to tweak to the configuration script in the steps detailed above.
+
+You will need to manually adapt your shell's environment to work with MacPorts and your chosen installation prefix (the value passed to configure's --prefix flag, defaulting to /opt/local):
+
+Add ${prefix}/bin and ${prefix}/sbin to the start of your PATH environment variable so that MacPorts-installed programs take precedence over system-provided programs of the same name.
+If a standard MANPATH environment variable already exists (that is, one that doesn't contain any empty components), add the ${prefix}/share/man path to it so that MacPorts-installed man pages are found by your shell.
+For Tiger and earlier only, add an appropriate X11 DISPLAY environment variable to run X11-dependent programs, as Leopard takes care of this requirement on its own.
+Lastly, you need to synchronize your installation with the MacPorts rsync server:
+
+sudo port -v selfupdate
+Upon completion MacPorts will be ready to install ports!
+
+It is recommended to run the above command on a regular basis to keep your installation current. Type “man port” at the command line prompt and/or browse over to our Guide to find out more information about using MacPorts. Help is also available.
+
 To use the Python API you need Swig 
  
     sudo port selfupdate
